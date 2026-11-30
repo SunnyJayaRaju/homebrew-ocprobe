@@ -4,7 +4,7 @@
 
 A Homebrew tap that installs [`ocprobe`](https://github.com/SunnyJayaRaju/oc-model-manager), the OpenCode Model Probe, from the source releases.
 
-<p align="center">
+<p align="left">
   <a href="Formula/ocprobe.rb"><img alt="Formula: ocprobe" src="https://img.shields.io/badge/formula-ocprobe-orange.svg?style=flat-square" /></a>
   <a href="https://github.com/SunnyJayaRaju/oc-model-manager"><img alt="Source: oc-model-manager" src="https://img.shields.io/badge/source-oc--model--manager-blue.svg?style=flat-square" /></a>
 </p>
